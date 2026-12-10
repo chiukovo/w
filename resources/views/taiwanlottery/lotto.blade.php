@@ -122,7 +122,18 @@
                           transition-all duration-300"> 再來一次 </button>
           </div>
         </div>
-        @include('layouts.taiwanlottery.article')
+                    <!-- AdSense: 模擬結果下方展示廣告 -->
+            <div class="my-6">
+                <ins class="adsbygoogle"
+                     style="display:block"
+                     data-ad-client="ca-pub-2560043137442562"
+                     data-ad-slot="4384181187"
+                     data-ad-format="auto"
+                     data-full-width-responsive="true"></ins>
+                <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+            </div>
+
+@include('layouts.taiwanlottery.article')
         @include('layouts.taiwanlottery.footer')
       </div>
     </div>
