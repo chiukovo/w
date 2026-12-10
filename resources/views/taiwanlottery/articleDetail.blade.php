@@ -20,7 +20,20 @@
             <div class="prose max-w-none">
                 {!! $article['content'] !!}
             </div>
-    
+
+            <!-- AdSense 展示廣告（文章內文下方） -->
+            <div class="my-8 text-center">
+                <ins class="adsbygoogle"
+                     style="display:block"
+                     data-ad-client="ca-pub-2560043137442562"
+                     data-ad-slot="4384181187"
+                     data-ad-format="auto"
+                     data-full-width-responsive="true"></ins>
+                <script>
+                     (adsbygoogle = window.adsbygoogle || []).push({});
+                </script>
+            </div>
+
             <!-- 同分類推薦文章 -->
             <div class="mt-12 pt-6 border-t border-gray-200">
                 <h4 class="text-lg font-semibold mb-4 text-blue-700">🔎 同分類推薦文章</h4>
