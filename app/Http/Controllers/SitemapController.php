@@ -12,9 +12,13 @@ class SitemapController extends Controller
     {
         $urls = collect([
             ['loc' => url('/'), 'lastmod' => now()->toAtomString()],
+            ['loc' => url('/taiwanlottery'), 'lastmod' => now()->toAtomString()],
             ['loc' => url('/taiwanlottery/539'), 'lastmod' => now()->toAtomString()],
             ['loc' => url('/taiwanlottery/lotto'), 'lastmod' => now()->toAtomString()],
             ['loc' => url('/taiwanlottery/articles'), 'lastmod' => now()->toAtomString()],
+            ['loc' => url('/rolovec'), 'lastmod' => now()->toAtomString()],
+            ['loc' => url('/lineage'), 'lastmod' => now()->toAtomString()],
+            ['loc' => url('/lineage/rank'), 'lastmod' => now()->toAtomString()],
         ]);
     
         $articles = Article::all();
