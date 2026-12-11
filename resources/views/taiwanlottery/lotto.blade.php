@@ -133,6 +133,10 @@
                 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
             </div>
 
+            <div class="mt-6 bg-blue-50 border border-blue-100 rounded-2xl p-4 sm:p-6 text-center">
+                <p class="text-sm sm:text-base text-gray-700">大樂透各獎項到底多難中？模擬完也看看真實數字：<a href="/taiwanlottery/probability" class="font-semibold text-blue-700 underline hover:text-blue-900">各獎項中獎機率完整表</a>，理性投注不迷信。</p>
+            </div>
+
 @include('layouts.taiwanlottery.article')
         @include('layouts.taiwanlottery.footer')
       </div>
