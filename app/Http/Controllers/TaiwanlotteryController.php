@@ -26,6 +26,11 @@ class TaiwanlotteryController extends Controller
         return view('taiwanlottery/539');
     }
 
+    public function probability()
+    {
+        return view('taiwanlottery/probability');
+    }
+
     public function articlesList()
     {
         $page = Request::get('page', 1);
