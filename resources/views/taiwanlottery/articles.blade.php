@@ -44,6 +44,19 @@
                 </div>
                 @endforeach
             </div>
+
+            <!-- 廣告 -->
+            <div class="my-8">
+                <ins class="adsbygoogle"
+                     style="display:block"
+                     data-ad-client="ca-pub-2560043137442562"
+                     data-ad-slot="4384181187"
+                     data-ad-format="auto"
+                     data-full-width-responsive="true"></ins>
+                <script>
+                    (adsbygoogle = window.adsbygoogle || []).push({});
+                </script>
+            </div>
             
             @include('layouts.taiwanlottery.share')
             <!-- 分頁 -->
