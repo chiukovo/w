@@ -6,7 +6,7 @@
         <loc>{{ $urlData['loc'] }}</loc>
         <lastmod>{{ $urlData['lastmod'] }}</lastmod>
         <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
+        <priority>{{ $urlData['priority'] ?? 0.6 }}</priority>
 
         <!-- 可選 hreflang，預設單語系 -->
         <xhtml:link rel="alternate" hreflang="zh-Hant" href="{{ $urlData['loc'] }}" />

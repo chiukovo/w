@@ -11,22 +11,29 @@ class SitemapController extends Controller
     public function index()
     {
         $urls = collect([
-            ['loc' => url('/'), 'lastmod' => now()->toAtomString()],
-            ['loc' => url('/taiwanlottery'), 'lastmod' => now()->toAtomString()],
-            ['loc' => url('/taiwanlottery/539'), 'lastmod' => now()->toAtomString()],
-            ['loc' => url('/taiwanlottery/lotto'), 'lastmod' => now()->toAtomString()],
-            ['loc' => url('/taiwanlottery/probability'), 'lastmod' => now()->toAtomString()],
-            ['loc' => url('/taiwanlottery/articles'), 'lastmod' => now()->toAtomString()],
-            ['loc' => url('/rolovec'), 'lastmod' => now()->toAtomString()],
-            ['loc' => url('/lineage'), 'lastmod' => now()->toAtomString()],
-            ['loc' => url('/lineage/rank'), 'lastmod' => now()->toAtomString()],
+            ['loc' => url('/'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
+            ['loc' => url('/taiwanlottery'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
+            ['loc' => url('/taiwanlottery/539'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
+            ['loc' => url('/taiwanlottery/lotto'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
+            ['loc' => url('/taiwanlottery/probability'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
+            ['loc' => url('/taiwanlottery/articles'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
+            ['loc' => url('/rolovec'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
+            ['loc' => url('/lineage'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
+            ['loc' => url('/lineage/rank'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
         ]);
     
-        $articles = Article::all();
+        // Only recent articles: 2,100+ auto-generated old news posts waste
+        // crawl budget and dilute the core simulator/probability pages.
+        // Old articles stay reachable via the article list, just not in sitemap.
+        $articles = Article::where("created_at", ">=", now()->subDays(90))
+            ->orderByDesc("created_at")
+            ->limit(300)
+            ->get();
         foreach ($articles as $article) {
             $urls->push([
                 'loc' => url('/taiwanlottery/articles/' . $article->slug),
-                'lastmod' => optional($article->updated_at)->toAtomString() ?? now()->toAtomString()
+                'lastmod' => optional($article->updated_at)->toAtomString() ?? now()->toAtomString(),
+                'priority' => '0.6'
             ]);
         }
     
