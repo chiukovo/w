@@ -215,6 +215,7 @@
                 <p class="text-sm sm:text-base text-gray-700">威力彩各獎項到底多難中？模擬完也看看真實數字：<a href="/taiwanlottery/probability" class="font-semibold text-blue-700 underline hover:text-blue-900">各獎項中獎機率完整表</a>，理性投注不迷信。</p>
             </div>
 
+@include('layouts.taiwanlottery.otherSimulators', ['current' => 'power'])
 @include('layouts.taiwanlottery.article')
             @include('layouts.taiwanlottery.footer')
         </div>
@@ -401,7 +402,7 @@
 
                 function switchGame(game) {
                     if (game == '威力彩') {
-                        location.href = '/';
+                        location.href = '/taiwanlottery';
                     } else if (game == '今彩539') {
                         location.href = '/taiwanlottery/539';
                     } else if (game == '大樂透') {
@@ -482,5 +483,8 @@
         }).mount('#app');
     </script>
     
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"威力彩模擬器","url":"https://94ichouo.com/taiwanlottery","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"zh-TW","description":"免費威力彩模擬下注工具，第一區38選6加第二區8選1，頭獎機率1/22,085,448，模擬與機率教育用途。","offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"台灣彩券模擬器","item":"https://94ichouo.com/"},{"@type":"ListItem","position":2,"name":"威力彩模擬器","item":"https://94ichouo.com/taiwanlottery"}]}]}
+    </script>
 </body>
 </html>

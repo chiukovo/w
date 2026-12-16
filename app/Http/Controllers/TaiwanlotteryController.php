@@ -11,6 +11,11 @@ use Request, Storage, Response, Hash, Auth, DB;
 
 class TaiwanlotteryController extends Controller
 {
+    public function home()
+    {
+        return view('taiwanlottery/home');
+    }
+
     public function index()
     {
         return view('taiwanlottery/index');

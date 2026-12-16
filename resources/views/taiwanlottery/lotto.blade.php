@@ -137,6 +137,7 @@
                 <p class="text-sm sm:text-base text-gray-700">大樂透各獎項到底多難中？模擬完也看看真實數字：<a href="/taiwanlottery/probability" class="font-semibold text-blue-700 underline hover:text-blue-900">各獎項中獎機率完整表</a>，理性投注不迷信。</p>
             </div>
 
+@include('layouts.taiwanlottery.otherSimulators', ['current' => 'lotto'])
 @include('layouts.taiwanlottery.article')
         @include('layouts.taiwanlottery.footer')
       </div>
@@ -356,7 +357,7 @@
       
           function switchGame(game) {
             if (game == '威力彩') {
-                location.href = '/';
+                location.href = '/taiwanlottery';
             } else if (game == '今彩539') {
                 location.href = '/taiwanlottery/539';
             } else if (game == '大樂透') {
@@ -395,5 +396,8 @@
       }).mount('#app');
       </script>
       
-  </body>
+      <script type="application/ld+json">
+    {"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"大樂透模擬器","url":"https://94ichouo.com/taiwanlottery/lotto","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"zh-TW","description":"免費大樂透模擬下注工具，49選6另開特別號，頭獎機率1/13,983,816，模擬與機率教育用途。","offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"台灣彩券模擬器","item":"https://94ichouo.com/"},{"@type":"ListItem","position":2,"name":"大樂透模擬器","item":"https://94ichouo.com/taiwanlottery/lotto"}]}]}
+    </script>
+</body>
 </html>

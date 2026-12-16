@@ -13,7 +13,7 @@
       <div class="max-w-7xl mx-auto px-4">
         <!-- 文章內文 -->
         <div class="mt-8 sm:mt-12 bg-white rounded-2xl shadow-xl p-4 sm:p-8 mb-10 max-w-3xl mx-auto">
-            <h2 class="text-3xl font-bold text-center mb-4 text-blue-700">{{ $article['title'] }}</h2>
+            <h1 class="text-3xl font-bold text-center mb-4 text-blue-700">{{ $article['title'] }}</h1>
             <div class="text-center text-sm text-gray-500 mb-6">
                 📌 分類：{{ $article['category'] }} ｜ 🕒 發佈時間：{{ \Carbon\Carbon::parse($article['published_at'])->format('Y-m-d') }}
             </div>
@@ -81,7 +81,7 @@
         setup() {
           function switchGame(game) {
               if (game == '威力彩') {
-                  location.href = '/';
+                  location.href = '/taiwanlottery';
               } else if (game == '今彩539') {
                   location.href = '/taiwanlottery/539';
               } else if (game == '大樂透') {
@@ -92,5 +92,19 @@
         }
       }).mount('#app');
     </script>
-  </body>
+      @php
+      $articleLd = [
+        '@context' => 'https://schema.org',
+        '@type' => 'Article',
+        'headline' => $article['title'],
+        'description' => Str::limit(strip_tags($article['content']), 120),
+        'datePublished' => \Carbon\Carbon::parse($article['published_at'])->toAtomString(),
+        'inLanguage' => 'zh-TW',
+        'mainEntityOfPage' => url('/taiwanlottery/articles/' . $article['slug']),
+        'author' => ['@type' => 'Organization', 'name' => '94ichouo 台灣彩券模擬器'],
+        'publisher' => ['@type' => 'Organization', 'name' => '94ichouo 台灣彩券模擬器'],
+      ];
+    @endphp
+    <script type="application/ld+json">{!! json_encode($articleLd, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) !!}</script>
+</body>
 </html>

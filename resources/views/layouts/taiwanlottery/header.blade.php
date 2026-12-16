@@ -286,7 +286,7 @@ $user = auth()->user();
     document.getElementById('gameSelect').addEventListener('change', (e) => {
       const game = e.target.value
       if (game == '威力彩') {
-          location.href = '/';
+          location.href = '/taiwanlottery';
       } else if (game == '今彩539') {
           location.href = '/taiwanlottery/539';
       } else if (game == '大樂透') {

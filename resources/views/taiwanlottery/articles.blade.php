@@ -13,7 +13,7 @@
       <div class="max-w-7xl mx-auto px-4">
           <!-- 文章列表 -->
           <div class="mt-8 sm:mt-12 bg-white rounded-2xl shadow-xl p-4 sm:p-8 mb-10">
-            <h2 class="text-3xl font-bold text-center mb-6 text-blue-700">🔥 熱門文章推薦</h2>
+            <h1 class="text-3xl font-bold text-center mb-6 text-blue-700">🔥 {{ $currentCategory ? $currentCategory . '攻略文章' : '彩券攻略文章' }}</h1>
       
             <!-- 分類選單 -->
             <div class="flex flex-wrap justify-center gap-3 mb-8">
@@ -82,7 +82,7 @@
         setup() {
           function switchGame(game) {
               if (game == '威力彩') {
-                  location.href = '/';
+                  location.href = '/taiwanlottery';
               } else if (game == '今彩539') {
                   location.href = '/taiwanlottery/539';
               } else if (game == '大樂透') {
@@ -93,5 +93,8 @@
         }
       }).mount('#app');
     </script>
-  </body>
+      <script type="application/ld+json">
+    {"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"彩券攻略文章","url":"https://94ichouo.com/taiwanlottery/articles","inLanguage":"zh-TW","description":"威力彩、大樂透、今彩539 模擬分析與中獎機率教育文章。"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"台灣彩券模擬器","item":"https://94ichouo.com/"},{"@type":"ListItem","position":2,"name":"彩券攻略文章","item":"https://94ichouo.com/taiwanlottery/articles"}]}]}
+    </script>
+</body>
 </html>
