@@ -51,6 +51,10 @@
             <h2 class="text-xl font-bold text-blue-700 mb-2">📊 中獎機率完整表</h2>
             <p class="text-sm text-gray-700">威力彩、大樂透、今彩539 每個獎項的中獎機率與組合公式逐步算法，數字都可以自己驗算。買之前先看懂機率。</p>
           </a>
+          <a href="/taiwanlottery/wheeling" class="block bg-blue-50 border border-blue-100 rounded-2xl p-6 hover:bg-blue-100 transition">
+            <h2 class="text-xl font-bold text-blue-700 mb-2">🧮 包牌計算器</h2>
+            <p class="text-sm text-gray-700">威力彩、大樂透、今彩539 包幾個號碼是幾注、多少錢？線上試算包牌注數、金額與頭獎機率，附完整對照表。</p>
+          </a>
           <a href="/taiwanlottery/articles" class="block bg-blue-50 border border-blue-100 rounded-2xl p-6 hover:bg-blue-100 transition">
             <h2 class="text-xl font-bold text-blue-700 mb-2">📚 彩券攻略文章</h2>
             <p class="text-sm text-gray-700">頭獎機率解析、獎金紀錄、歷史號碼統計等機率教育文章，幫你用數字而不是感覺看彩券。</p>
