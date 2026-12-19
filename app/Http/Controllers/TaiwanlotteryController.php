@@ -41,6 +41,11 @@ class TaiwanlotteryController extends Controller
         return view('taiwanlottery/wheeling');
     }
 
+    public function expectedValue()
+    {
+        return view('taiwanlottery/expected-value');
+    }
+
     public function articlesList()
     {
         $page = Request::get('page', 1);

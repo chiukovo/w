@@ -92,7 +92,7 @@
 
           <h2 class="text-2xl font-bold mt-8 mb-3 text-blue-700">常見問題</h2>
           <h3 class="font-bold mt-4 mb-1">買很多注，頭獎機率會變高多少？</h3>
-          <p class="mb-3">每一注是獨立的。以威力彩為例，買 100 注不同號碼，頭獎機率約從 0.0000045% 變成 0.00045%，還是非常低。注數翻倍，機率也只是等比例增加，不會因為「包牌」就改變每注的期望值。包幾個號碼是幾注、多少錢，可以用<a class="text-blue-600 underline" href="/taiwanlottery/wheeling">包牌計算器</a>試算。</p>
+          <p class="mb-3">每一注是獨立的。以威力彩為例，買 100 注不同號碼，頭獎機率約從 0.0000045% 變成 0.00045%，還是非常低。注數翻倍，機率也只是等比例增加，不會因為「包牌」就改變每注的期望值。包幾個號碼是幾注、多少錢，可以用<a class="text-blue-600 underline" href="/taiwanlottery/wheeling">包牌計算器</a>試算；頭獎累積到多少才划算，可以用<a class="text-blue-600 underline" href="/taiwanlottery/expected-value">期望值計算器</a>算。</p>
           <h3 class="font-bold mt-4 mb-1">看冷熱號、拖牌或歷史開獎，能提高中獎機率嗎？</h3>
           <p class="mb-3">不能。每期開獎都是獨立事件，過去開過什麼號碼，不影響下一期的機率；每個號碼組合出現的機會完全相同。統計分析可以當娛樂參考，但不會改變上表的機率。</p>
           <h3 class="font-bold mt-4 mb-1">哪一種彩券最容易中獎？</h3>

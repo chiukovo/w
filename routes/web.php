@@ -43,6 +43,7 @@ Route::get('/taiwanlottery/lotto', 'App\Http\Controllers\TaiwanlotteryController
 Route::get('/taiwanlottery/539', 'App\Http\Controllers\TaiwanlotteryController@fivethreenine');
 Route::get('/taiwanlottery/probability', 'App\Http\Controllers\TaiwanlotteryController@probability');
 Route::get('/taiwanlottery/wheeling', 'App\Http\Controllers\TaiwanlotteryController@wheeling');
+Route::get('/taiwanlottery/expected-value', 'App\Http\Controllers\TaiwanlotteryController@expectedValue');
 Route::get('/taiwanlottery/articles', 'App\Http\Controllers\TaiwanlotteryController@articlesList');
 Route::get('/taiwanlottery/articles/{slug}', 'App\Http\Controllers\TaiwanlotteryController@articlesDetail');
 Route::get('/sitemap.xml', [\App\Http\Controllers\SitemapController::class, 'index']);

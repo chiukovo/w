@@ -13,6 +13,7 @@
         @endif
         <a href="/taiwanlottery/probability" class="inline-block bg-emerald-500 hover:bg-emerald-600 text-white text-sm font-semibold py-2 px-5 rounded-full transition">中獎機率完整表</a>
         <a href="/taiwanlottery/wheeling" class="inline-block bg-amber-500 hover:bg-amber-600 text-white text-sm font-semibold py-2 px-5 rounded-full transition">包牌計算器</a>
+        <a href="/taiwanlottery/expected-value" class="inline-block bg-rose-500 hover:bg-rose-600 text-white text-sm font-semibold py-2 px-5 rounded-full transition">期望值計算器</a>
     </div>
     <p class="text-center text-xs sm:text-sm text-gray-500 mt-3">三款彩券頭獎機率差很多：威力彩 1/22,085,448、大樂透 1/13,983,816、今彩539 1/575,757。模擬只是娛樂與機率教育，不保證中獎。</p>
 </div>

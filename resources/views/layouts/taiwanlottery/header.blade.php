@@ -30,6 +30,11 @@ $user = auth()->user();
         🧮 包牌計算
       </a>
 
+      <a href="/taiwanlottery/expected-value"
+        class="bg-white text-blue-600 text-xs px-3 py-1.5 rounded shadow-sm hover:bg-blue-50 transition whitespace-nowrap">
+        💰 期望值
+      </a>
+
       <a id="rankBtn" href="#"
         class="bg-white text-blue-600 text-xs px-3 py-1.5 rounded shadow-sm hover:bg-blue-50 transition whitespace-nowrap relative">
         🏅 排行

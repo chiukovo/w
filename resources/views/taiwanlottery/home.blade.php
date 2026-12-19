@@ -55,6 +55,10 @@
             <h2 class="text-xl font-bold text-blue-700 mb-2">🧮 包牌計算器</h2>
             <p class="text-sm text-gray-700">威力彩、大樂透、今彩539 包幾個號碼是幾注、多少錢？線上試算包牌注數、金額與頭獎機率，附完整對照表。</p>
           </a>
+          <a href="/taiwanlottery/expected-value" class="block bg-blue-50 border border-blue-100 rounded-2xl p-6 hover:bg-blue-100 transition">
+            <h2 class="text-xl font-bold text-blue-700 mb-2">💰 期望值計算器</h2>
+            <p class="text-sm text-gray-700">頭獎累積到幾億才划算？威力彩約 22.09 億、大樂透約 6.99 億才是只算頭獎的損益兩平。線上試算每注期望值與回報率。</p>
+          </a>
           <a href="/taiwanlottery/articles" class="block bg-blue-50 border border-blue-100 rounded-2xl p-6 hover:bg-blue-100 transition">
             <h2 class="text-xl font-bold text-blue-700 mb-2">📚 彩券攻略文章</h2>
             <p class="text-sm text-gray-700">頭獎機率解析、獎金紀錄、歷史號碼統計等機率教育文章，幫你用數字而不是感覺看彩券。</p>
