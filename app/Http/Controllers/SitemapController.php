@@ -18,6 +18,7 @@ class SitemapController extends Controller
             ['loc' => url('/taiwanlottery/probability'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
             ['loc' => url('/taiwanlottery/wheeling'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
             ['loc' => url('/taiwanlottery/expected-value'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
+            ['loc' => url('/taiwanlottery/spring-festival-2027'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
             ['loc' => url('/taiwanlottery/articles'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
             ['loc' => url('/rolovec'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
             ['loc' => url('/lineage'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],

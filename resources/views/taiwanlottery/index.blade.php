@@ -212,7 +212,7 @@
             </div>
 
             <div class="mt-6 bg-blue-50 border border-blue-100 rounded-2xl p-4 sm:p-6 text-center">
-                <p class="text-sm sm:text-base text-gray-700">威力彩各獎項到底多難中？模擬完也看看真實數字：<a href="/taiwanlottery/probability" class="font-semibold text-blue-700 underline hover:text-blue-900">各獎項中獎機率完整表</a>，理性投注不迷信。</p>
+                <p class="text-sm sm:text-base text-gray-700">威力彩各獎項到底多難中？模擬完也看看真實數字：<a href="/taiwanlottery/probability" class="font-semibold text-blue-700 underline hover:text-blue-900">各獎項中獎機率完整表</a>，理性投注不迷信。春節期間大樂透連開 20 天，日期期別看<a href="/taiwanlottery/spring-festival-2027" class="font-semibold text-blue-700 underline hover:text-blue-900">2027 春節連開整理</a>。</p>
             </div>
 
 @include('layouts.taiwanlottery.otherSimulators', ['current' => 'power'])
