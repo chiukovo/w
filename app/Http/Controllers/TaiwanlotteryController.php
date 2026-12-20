@@ -51,6 +51,11 @@ class TaiwanlotteryController extends Controller
         return view('taiwanlottery/spring-festival-2027');
     }
 
+    public function compare()
+    {
+        return view('taiwanlottery/compare');
+    }
+
     public function articlesList()
     {
         $page = Request::get('page', 1);

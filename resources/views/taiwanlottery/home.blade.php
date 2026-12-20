@@ -63,6 +63,10 @@
             <h2 class="text-xl font-bold text-blue-700 mb-2">🧧 2027 大樂透春節連開 20 天</h2>
             <p class="text-sm text-gray-700">2/1–2/20 連續 20 天開獎，今彩539 兩個星期日也加開。完整日期期別表、預算試算與加碼獎金公布進度。</p>
           </a>
+          <a href="/taiwanlottery/compare" class="block bg-blue-50 border border-blue-100 rounded-2xl p-6 hover:bg-blue-100 transition">
+            <h2 class="text-xl font-bold text-blue-700 mb-2">⚖️ 威力彩 vs 大樂透 vs 今彩539 哪個好中？</h2>
+            <p class="text-sm text-gray-700">同樣花 100 元：任一獎機率今彩539 約 21.50%、威力彩 11.78%、大樂透 6.09%。頭獎、固定獎期望值一次比完。</p>
+          </a>
           <a href="/taiwanlottery/articles" class="block bg-blue-50 border border-blue-100 rounded-2xl p-6 hover:bg-blue-100 transition">
             <h2 class="text-xl font-bold text-blue-700 mb-2">📚 彩券攻略文章</h2>
             <p class="text-sm text-gray-700">頭獎機率解析、獎金紀錄、歷史號碼統計等機率教育文章，幫你用數字而不是感覺看彩券。</p>
