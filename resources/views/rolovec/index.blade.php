@@ -14,6 +14,7 @@
   <meta property="og:description" content="最完整RO精煉模擬器！自動計算精煉花費與運氣，讓你無痛練習衝裝，體驗非洲人歐洲人手氣！" />
   <meta property="og:image" content="https://94ichouo.com/img/rolovec/success.png?v=4" />
   <meta property="og:url" content="https://94ichouo.com/rolovec" />
+  <link rel="canonical" href="https://94ichouo.com/rolovec" />
 
   <!-- 行動裝置/Apple 裝置啟用桌面模式 -->
   <meta name="apple-mobile-web-app-capable" content="yes" />

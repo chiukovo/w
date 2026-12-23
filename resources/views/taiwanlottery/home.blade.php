@@ -71,6 +71,18 @@
             <h2 class="text-xl font-bold text-blue-700 mb-2">📚 彩券攻略文章</h2>
             <p class="text-sm text-gray-700">頭獎機率解析、獎金紀錄、歷史號碼統計等機率教育文章，幫你用數字而不是感覺看彩券。</p>
           </a>
+          <a href="/rolovec" class="block bg-blue-50 border border-blue-100 rounded-2xl p-6 hover:bg-blue-100 transition">
+            <h2 class="text-xl font-bold text-blue-700 mb-2">⚔️ RO 精煉模擬器</h2>
+            <p class="text-gray-600">守護永恆的愛 Classic 裝備衝裝成功率真實模擬，先算花費再衝裝。</p>
+          </a>
+          <a href="/lineage" class="block bg-blue-50 border border-blue-100 rounded-2xl p-6 hover:bg-blue-100 transition">
+            <h2 class="text-xl font-bold text-blue-700 mb-2">🃏 天堂W 模擬抽卡</h2>
+            <p class="text-gray-600">免費模擬抽卡機率，看看自己臉黑不黑，再決定要不要課金。</p>
+          </a>
+          <a href="/lineage/rank" class="block bg-blue-50 border border-blue-100 rounded-2xl p-6 hover:bg-blue-100 transition">
+            <h2 class="text-xl font-bold text-blue-700 mb-2">🏆 天堂W 抽卡排行榜</h2>
+            <p class="text-gray-600">玩家模擬抽卡戰績排行，歐洲人與非洲人一目了然。</p>
+          </a>
         </div>
 
         <!-- 使用說明 -->
