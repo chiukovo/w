@@ -67,6 +67,10 @@
             <h2 class="text-xl font-bold text-blue-700 mb-2">⚖️ 威力彩 vs 大樂透 vs 今彩539 哪個好中？</h2>
             <p class="text-sm text-gray-700">同樣花 100 元：任一獎機率今彩539 約 21.50%、威力彩 11.78%、大樂透 6.09%。頭獎、固定獎期望值一次比完。</p>
           </a>
+          <a href="/taiwanlottery/prize-tax" class="block bg-blue-50 border border-blue-100 rounded-2xl p-6 hover:bg-blue-100 transition">
+            <h2 class="text-xl font-bold text-blue-700 mb-2">🧾 中獎扣稅與領獎試算</h2>
+            <p class="text-sm text-gray-700">中獎實領多少？超過 5,000 元扣 20% 所得稅、匯款再扣 0.4% 印花稅，大獎實領約 79.6%。線上試算＋兌獎地點級距與 3 個月期限。</p>
+          </a>
           <a href="/taiwanlottery/articles" class="block bg-blue-50 border border-blue-100 rounded-2xl p-6 hover:bg-blue-100 transition">
             <h2 class="text-xl font-bold text-blue-700 mb-2">📚 彩券攻略文章</h2>
             <p class="text-sm text-gray-700">頭獎機率解析、獎金紀錄、歷史號碼統計等機率教育文章，幫你用數字而不是感覺看彩券。</p>

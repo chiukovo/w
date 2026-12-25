@@ -56,6 +56,11 @@ class TaiwanlotteryController extends Controller
         return view('taiwanlottery/compare');
     }
 
+    public function prizeTax()
+    {
+        return view('taiwanlottery/prize-tax');
+    }
+
     public function articlesList()
     {
         $page = Request::get('page', 1);
